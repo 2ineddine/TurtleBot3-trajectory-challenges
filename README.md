@@ -133,5 +133,5 @@ for making these resources publicly available and pedagogically accessible.
 
 ---
 ## 7  Authors
-Maintainer: 2ineddine - zbou6599@gmail.com  
+Maintainer: 2ineddine
 
